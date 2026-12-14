@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 26
+  productGUID: 00000000000000000000000000000000
+  AndroidProfiler: 0
+  defaultScreenOrientation: 3
+  companyName: Sanju Games
+  productName: Courier Delivery 3D
+  bundleVersion: 1.1.0
+  applicationIdentifier:
+    Android: com.sanju.courierdelivery3d
+  AndroidBundleVersionCode: 2
+  AndroidMinSdkVersion: 24
+  AndroidTargetArchitectures: 2
+  scriptingBackend:
+    Android: 1
+  activeInputHandler: 2
